@@ -1,0 +1,9 @@
+include CHANGELOG.md
+include CONTRIBUTING.md
+include ROADMAP.md
+include RULES.md
+include SECURITY.md
+include AGENTS.md
+include uv.lock
+recursive-include tests/fixtures *.xml *.ris
+recursive-include .github/workflows *.yml

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xml>
+  <records>
+    <record>
+      <rec-number>1</rec-number>
+      <ref-type name="Journal Article">17</ref-type>
+      <contributors><authors><author>Smith,  Jane</author><author>Li, Wei</author></authors></contributors>
+      <titles>
+        <title><style>Consumer  trust in digital platforms</style></title>
+        <secondary-title><style>Journal of Digital Markets</style></secondary-title>
+      </titles>
+      <dates><year><style>2024</style></year></dates>
+      <volume><style>12</style></volume>
+      <number><style>2</style></number>
+      <pages><style>10-25</style></pages>
+      <electronic-resource-num><style>https://doi.org/10.1234/ABC.1</style></electronic-resource-num>
+      <urls><web-urls><url><style>https://doi.org/10.1234/abc.1</style></url></web-urls></urls>
+      <custom1><style>must survive export</style></custom1>
+    </record>
+    <record>
+      <rec-number>2</rec-number>
+      <ref-type name="Journal Article">17</ref-type>
+      <contributors><authors><author>Smith, Jane</author><author>Li, Wei</author></authors></contributors>
+      <titles>
+        <title><style>Consumer trust in digital platforms</style></title>
+        <secondary-title><style>Journal of Digital Markets</style></secondary-title>
+      </titles>
+      <dates><year><style>2024</style></year></dates>
+      <electronic-resource-num><style>10.1234/abc.1</style></electronic-resource-num>
+    </record>
+    <record>
+      <rec-number>3</rec-number>
+      <ref-type name="Journal Article">17</ref-type>
+      <contributors><authors><author>Alice and Bob</author></authors></contributors>
+      <titles><title><style></style></title></titles>
+      <dates><year><style>3025</style></year></dates>
+      <electronic-resource-num><style>not-a-doi</style></electronic-resource-num>
+      <urls><web-urls><url><style>https://doi.org/10.9999/other</style></url></web-urls></urls>
+    </record>
+  </records>
+</xml>
+
