@@ -34,8 +34,9 @@ dev = [
 citeclean = "citeclean.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/OWNER/CiteClean"
-Issues = "https://github.com/OWNER/CiteClean/issues"
+Homepage = "https://github.com/p146575-dotcom/CiteClean"
+Repository = "https://github.com/p146575-dotcom/CiteClean"
+Issues = "https://github.com/p146575-dotcom/CiteClean/issues"
 
 [tool.setuptools]
 package-dir = {"" = "src"}
